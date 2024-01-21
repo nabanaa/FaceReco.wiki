@@ -1,30 +1,31 @@
-### Narzędzie do wykrywania i katalogowania twarzy
+# Narzędzie do wykrywania i katalogowania twarzy
 
 Narzędzie do wykrywania i katalogowania twarzy w obrazach. Wykorzystuje bibliotekę OpenCV do wykrywania twarzy, a następnie zapisuje je w bazie danych.
-Instalacja
 
-Aby móc pobrać repozytorium, należy posiadać rozszerzenie [Git LFS](https://github.com/git-lfs/git-lfs).
+## Instalacja
 
-    Linux:
-        Menedżer pakietów dystrybucji: np. apt-get install git-lfs
+Aby móc pobrać repozytorium, należy posiadać rozszrzenie [Git LFS](https://github.com/git-lfs/git-lfs).
 
-    Windows:
-        [Oficjalny instalator](https://git-lfs.github.com/)
+- Linux:
+  - Menedżer pakietów dystrybucji: np. `apt-get install git-lfs`
+- Windows:
 
-    MacOS:
-        Menedżer pakietów Homebrew: brew install git-lfs
+  - [Oficjalny instalator](https://git-lfs.github.com/)
 
-    [Binarne paczki](https://github.com/git-lfs/git-lfs) dostępne dla Linux, Windows i MacOS.
+- MacOS:
+  - Menedżer pakietów Homebrew: `brew install git-lfs`
+- [Binarne paczki](https://github.com/git-lfs/git-lfs) dostępne dla Linux, Windows i MacOS.
 
 Aby zainstalować git lfs, należy użyć polecenia:
 
-git lfs install
+`git lfs install`
 
 Aby zainstalować wymagane biblioteki, należy użyć polecenia:
 
-pip install -r requirements.txt
-Wymagania
+`pip install -r requirements.txt`
 
-    Python 3.11+
-    Pip
-    Wszystko z requirements.txt
+### Wymagania
+
+- Python 3.11+
+- Pip
+- Wszystko z `requirements.txt`
