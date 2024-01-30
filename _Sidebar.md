@@ -1,11 +1,11 @@
-[Home](https://github.com/nabanaa/FaceReco/wiki)
+### [Home](https://github.com/nabanaa/FaceReco/wiki)
 
-[Strona główna](https://github.com/nabanaa/FaceReco/wiki/Strona-g%C5%82%C3%B3wna)
+### [Strona główna](https://github.com/nabanaa/FaceReco/wiki/Strona-g%C5%82%C3%B3wna)
 
-[App](https://github.com/nabanaa/FaceReco/wiki/App)
+### [App](https://github.com/nabanaa/FaceReco/wiki/App)
 
-[Camera Capture](https://github.com/nabanaa/FaceReco/wiki/Camera-Capture)
+### [Camera Capture](https://github.com/nabanaa/FaceReco/wiki/Camera-Capture)
 
-[Notatniki Colab](https://github.com/nabanaa/FaceReco/wiki/Notatniki-Colab)
+### [Notatniki Colab](https://github.com/nabanaa/FaceReco/wiki/Notatniki-Colab)
 
-[Venv](https://github.com/nabanaa/FaceReco/wiki/venv)
+### [Venv](https://github.com/nabanaa/FaceReco/wiki/venv)
